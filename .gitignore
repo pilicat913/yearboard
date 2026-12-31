@@ -1,0 +1,5 @@
+worker/index.js
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
